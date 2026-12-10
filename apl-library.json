@@ -3,7 +3,7 @@
  "package": "factoradic",
  "version": "1.0.0",
  "title": "مكتبة factoradic للغة APL",
- "description": "مكتبة factoradic للغة APL. كلمات عربية للغة APL تلف حزمة factoradic.",
+ "description": "التحويل من نظام العوامل وإليه بأسماء عربية: من الأعداد الصحيحة ومن المعاملات.",
  "entry": "factoradic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
